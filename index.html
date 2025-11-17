@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block conteudo %}
+
+<img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png" 
+     alt="Google logo" class="logo">
+
+<h3>{{ mensagem }}</h3>
+
+<form action="/buscar" method="get" class="search-form">
+  <input type="text" name="q" placeholder="Pesquise no Google" required class="search-box">
+  <div class="buttons">
+    <input type="submit" value="Pesquisa Google">
+  </div>
+</form>
+
+{% endblock %}
